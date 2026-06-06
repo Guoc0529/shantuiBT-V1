@@ -1,0 +1,1 @@
+/usr/bin/c++  -O3 -DNDEBUG   CMakeFiles/t05_crossdoor.dir/t05_crossdoor.cpp.o  -o t05_crossdoor  -Wl,-rpath,/home/wh/shantui/behaviorTreev4_ws/src/BehaviorTree.CPP/build_release ../sample_nodes/lib/libbt_sample_nodes.a ../libbehaviortree_cpp.so 

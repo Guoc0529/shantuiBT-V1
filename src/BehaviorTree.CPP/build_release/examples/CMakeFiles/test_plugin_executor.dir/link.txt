@@ -1,0 +1,1 @@
+/usr/bin/c++  -O3 -DNDEBUG   CMakeFiles/test_plugin_executor.dir/plugin_example/plugin_executor.cpp.o  -o test_plugin_executor  -Wl,-rpath,/home/wh/shantui/behaviorTreev4_ws/src/BehaviorTree.CPP/build_release ../libbehaviortree_cpp.so 

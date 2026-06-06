@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -O3 -DNDEBUG  -shared -Wl,-soname,test_plugin_action.so -o test_plugin_action.so CMakeFiles/test_plugin_action.dir/plugin_example/plugin_action.cpp.o  -Wl,-rpath,/home/wh/shantui/behaviorTreev4_ws/src/BehaviorTree.CPP/build_release ../libbehaviortree_cpp.so 

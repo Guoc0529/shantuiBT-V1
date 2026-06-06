@@ -1,0 +1,1 @@
+/usr/bin/c++  -O3 -DNDEBUG   CMakeFiles/t03_generic_ports.dir/t03_generic_ports.cpp.o  -o t03_generic_ports  -Wl,-rpath,/home/wh/shantui/behaviorTreev4_ws/src/BehaviorTree.CPP/build_release ../sample_nodes/lib/libbt_sample_nodes.a ../libbehaviortree_cpp.so 

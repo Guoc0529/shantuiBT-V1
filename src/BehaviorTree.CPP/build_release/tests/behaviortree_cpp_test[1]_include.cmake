@@ -1,0 +1,5 @@
+if(EXISTS "/home/wh/shantui/behaviorTreev4_ws/src/BehaviorTree.CPP/build_release/tests/behaviortree_cpp_test[1]_tests.cmake")
+  include("/home/wh/shantui/behaviorTreev4_ws/src/BehaviorTree.CPP/build_release/tests/behaviortree_cpp_test[1]_tests.cmake")
+else()
+  add_test(behaviortree_cpp_test_NOT_BUILT behaviortree_cpp_test_NOT_BUILT)
+endif()

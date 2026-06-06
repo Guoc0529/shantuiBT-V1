@@ -1,0 +1,30 @@
+# ROS Catkin build files
+build/
+devel/
+install/
+
+# ROS log files
+logs/
+
+# Other build artifacts
+*.a
+*.o
+*.so
+*.user
+
+# Python cache
+*.pyc
+__pycache__/
+
+# Common temporary files
+*~
+*.swp
+
+# IDE files
+.vscode/
+.idea/
+
+# Specific log files from your project
+*.log
+*.btlog
+

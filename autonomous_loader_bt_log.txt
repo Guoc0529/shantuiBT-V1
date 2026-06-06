@@ -1,0 +1,95 @@
+[0m[ INFO] [1766468409.486299309]: Starting autonomous loader robot behavior tree node[0m
+[0m[ INFO] [1766468409.486670517]: Tree file: autonomous_loader_tree.xml[0m
+[0m[ INFO] [1766468409.486676401]: Config file: loader_config.yaml[0m
+[0m[ INFO] [1766468409.486685844]: Loop rate: 10.0 Hz[0m
+[0m[ INFO] [1766468409.486849152]: [PATH] Using param(~package_root): /home/wh/shantui/behaviorTreev4_ws/src/autonomous_loader_bt[0m
+[0m[ INFO] [1766468409.487419580]: Successfully loaded config file: /home/wh/shantui/behaviorTreev4_ws/src/autonomous_loader_bt/config/loader_config.yaml[0m
+[0m[ INFO] [1766468409.490797938]: Service /liaodou advertised (private namespace: /autonomous_loader_bt_node/liaodou)[0m
+[0m[ INFO] [1766468409.490815675]: Waiting for task requests from scheduler...[0m
+[0m[ INFO] [1766468409.490820538]: All ROS topics set up[0m
+[0m[ INFO] [1766468409.494075025]: Waiting for /navigate action server...[0m
+[0m[ INFO] [1766468447.799514898]: /navigate action server connected.[0m
+[0m[ INFO] [1766468447.799561077]: ROS Topic Manager initialized.[0m
+[0m[ INFO] [1766468447.800781737]: Registered all autonomous loader robot behavior tree nodes[0m
+[0m[ INFO] [1766468447.801760880]: [PATH] Using param(~package_root): /home/wh/shantui/behaviorTreev4_ws/src/autonomous_loader_bt[0m
+[0m[ INFO] [1766468447.834397686]: Successfully loaded behavior tree: /home/wh/shantui/behaviorTreev4_ws/src/autonomous_loader_bt/trees/autonomous_loader_tree.xml[0m
+[0m[ INFO] [1766468447.834410946]: Console logging disabled (use enable_console_logging:=true to enable)[0m
+[0m[ INFO] [1766468447.836619732]: File logging enabled: autonomous_loader_logs.btlog[0m
+[0m[ INFO] [1766468447.836666630]: Waiting for tasks from scheduler (service /liaodou or topic /scheduler/start_task)[0m
+[0m[ INFO] [1766468447.836715497]: Autonomous loader robot behavior tree node started[0m
+[0m[ INFO] [1766468462.222660663]: Received start task command - Task ID: 358, Bin: 2, Hopper: 4[0m
+[0m[ INFO] [1766468462.224021193]: Set param ArmBucketState=2 (prepare raise arm)[0m
+[0m[ INFO] [1766468462.237775120]: [TASK] Start Task #358 (bin=2, hopper=4). Set /pileID=2[0m
+[0m[ INFO] [1766468462.239329830]: [PARAM] Set ArmBucketState=2[0m
+[0m[ INFO] [1766468462.239434247]: [WAIT] Task started, preparing arm. Waiting for 'ArmBucketState' to be set to 10 (by Work Device). Timeout: 300.0s[0m
+[0m[ INFO] [1766468469.337148431]: [DONE] Task started, preparing arm. ArmBucketState reached 10 (Action Completed)[0m
+[0m[ INFO] [1766468469.339326663]: [SCOOP] Successfully got scoop point for pile 2[0m
+[0m[ INFO] [1766468469.339395399]: Reset distance_to_goal to 1000.0[0m
+[0m[ INFO] [1766468469.339418293]: [NAV] Sending goal (10.00, 10.00), status: 2 -> 0[0m
+[0m[ INFO] [1766468486.460960860]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468486.461033076]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468486.461068006]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468486.461102704]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468486.461139007]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468486.461171616]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468486.461206387]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468486.461237290]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468486.461271151]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468486.461304444]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468486.461339573]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468486.461373280]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468486.461409365]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468486.461441926]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468487.898410636]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468487.898567781]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468487.898615270]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468487.898649169]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468487.898685051]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468487.898715976]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468487.898742477]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468487.898780774]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468487.898817739]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468487.898847736]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468487.898883214]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468487.898919853]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468487.898952933]: [BT] Manual intervention complete signal received.[0m
+[0m[ INFO] [1766468487.898990999]: [BT] Manual intervention complete signal received.[0m
+... logging to /home/wh/.ros/log/d7c7ee1a-dfc1-11f0-b9f0-c5ac02fa7cda/roslaunch-wh-NUC-401609.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/wh/shantui/behaviorTreev4_ws/src/autonomous_loader_bt/launch/autonomous_loader_bt.launch
+[1mstarted roslaunch server http://wh-NUC:45955/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /autonomous_loader_bt_node/enable_groot2: False
+ * /autonomous_loader_bt_node/enable_logging: True
+ * /autonomous_loader_bt_node/groot2_port: 1666
+ * /autonomous_loader_bt_node/log_file: autonomous_loader...
+ * /autonomous_loader_bt_node/package_root: /home/wh/shantui/...
+ * /autonomous_loader_bt_node/tree_file: autonomous_loader...
+ * /autonomous_loader_bt_node/tree_loop_rate: 10.0
+ * /rosdistro: noetic
+ * /rosversion: 1.16.0
+
+NODES
+  /
+    autonomous_loader_bt_node (autonomous_loader_bt/autonomous_loader_bt_node)
+
+auto-starting new master
+[1mprocess[master]: started with pid [401625][0m
+[1mROS_MASTER_URI=http://localhost:11311[0m
+]2;/home/wh/shantui/behaviorTreev4_ws/src/autonomous_loader_bt/launch/autonomous_loader_bt.launch http://localhost:11311
+[1msetting /run_id to d7c7ee1a-dfc1-11f0-b9f0-c5ac02fa7cda[0m
+[1mprocess[rosout-1]: started with pid [401642][0m
+started core service [/rosout]
+[1mprocess[autonomous_loader_bt_node-2]: started with pid [401649][0m
+[autonomous_loader_bt_node-2] killing on exit
+[rosout-1] killing on exit
+[master] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

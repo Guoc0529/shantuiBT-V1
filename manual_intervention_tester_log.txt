@@ -1,0 +1,17 @@
+[INFO] [1766468447.398985]: [MI-Nav] /navigate ActionServer started (speed=1.50 m/s)
+
+==================================================
+ Manual Intervention Tester
+==================================================
+  f : switch to PLAN_FAIL (规划失败)
+  a : switch to BAD_ARRIVAL (误差超阈值)
+  n : switch to NORMAL
+  m : publish manual_intervention_complete=True
+  s : send random TaskCommand
+  e : send EndTask
+  h : help
+  q : quit
+==================================================
+[INFO] [1766468462.222161]: [MI] Sent Task #358 (bin=2 hopper=4)
+[INFO] [1766468486.460401]: [MI] Sent manual_intervention_complete True
+[INFO] [1766468487.897921]: [MI] Sent manual_intervention_complete True

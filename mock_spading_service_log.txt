@@ -1,0 +1,8 @@
+[INFO] [1766468416.191197]: 
+[93mCurrent Mode: Zero Mode (returns 0,0). Press 't' to toggle, 'q' to quit.[0m
+[INFO] [1766468416.192817]: [MockSpadingService] /spadingPose service is ready.
+[INFO] [1766468452.623443]: 
+[93mCurrent Mode: Real Point Mode (returns (10.0, 10.0)). Press 't' to toggle, 'q' to quit.[0m
+[INFO] [1766468469.337880]: [MockSpadingService] Received request for pileID: 2
+[INFO] [1766468469.338707]: [MockSpadingService] Responding in Real Point Mode: (10.0, 10.0)
+[INFO] [1766468514.377835]: Exiting...
